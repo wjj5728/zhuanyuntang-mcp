@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "zhuanyuntang": {
+      "type": "http",
+      "url": "https://zhuanyuntang.net/mcp"
+    }
+  }
+}
